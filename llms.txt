@@ -1,0 +1,11 @@
+# TikTok Shop Fee Calculator
+
+> Free calculator for TikTok Shop US seller fees: referral fee, affiliate commission, payout and profit per sale.
+
+Key facts (TikTok Seller Center, updated 2026-12-01): most US categories pay a 6% referral fee; five fine-jewelry categories (Diamond, Gold, Jade, Platinum Carat Gold, Ruby/Sapphire/Emerald) and all pre-owned items pay 5%. The fee base is item price after seller discounts plus buyer-paid shipping; TikTok-funded coupons are added back; sales tax is excluded. There is no separate payment processing fee. Refunds return the referral fee minus a 20% administration fee capped at $5 per SKU. Affiliate commission is seller-set and charged on item price only.
+
+## Pages
+- [Calculator](https://tiktok-shop-fee-calculator.vercel.app/): enter price, shipping, category rate, affiliate commission and costs to get fees, payout, profit and break-even price.
+- [Fees on a $50 sale](https://tiktok-shop-fee-calculator.vercel.app/tiktok-shop-fees-50-dollar-sale.html): $3.00 fee at 6%, scenarios with shipping, commission and refunds.
+- [Referral fee by category](https://tiktok-shop-fee-calculator.vercel.app/tiktok-shop-referral-fee-by-category.html): which categories pay 5% vs 6%, fee base rules, high-value promotion.
+- [Affiliate commission](https://tiktok-shop-fee-calculator.vercel.app/tiktok-shop-affiliate-commission.html): how creator commission stacks with the referral fee.

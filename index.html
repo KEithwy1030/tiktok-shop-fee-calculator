@@ -1,0 +1,107 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>TikTok Shop Fee Calculator — 6% Referral Fee, Payout & Profit</title>
+<meta name="description" content="Free TikTok Shop US fee calculator: 6% referral fee on most categories (5% fine jewelry and pre-owned), affiliate commission, payout and profit per sale.">
+<link rel="canonical" href="https://tiktok-shop-fee-calculator.vercel.app/">
+<meta property="og:type" content="website">
+<meta property="og:title" content="TikTok Shop Fee Calculator — 6% Referral Fee, Payout & Profit">
+<meta property="og:description" content="Free TikTok Shop US fee calculator: 6% referral fee on most categories (5% fine jewelry and pre-owned), affiliate commission, payout and profit per sale.">
+<meta property="og:url" content="https://tiktok-shop-fee-calculator.vercel.app/">
+<meta property="og:image" content="https://tiktok-shop-fee-calculator.vercel.app/assets/og-image.png">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="icon" href="/favicon.ico" sizes="any">
+<link rel="icon" type="image/png" href="/assets/favicon-32.png" sizes="32x32">
+<link rel="apple-touch-icon" href="/assets/favicon-180.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="/assets/style.css">
+<script async src="https://www.googletagmanager.com/gtag/js?id=G-XXXXXXXXXX"></script>
+<script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-XXXXXXXXXX');</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"TikTok Shop Fee Calculator","applicationCategory":"FinanceApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Estimate TikTok Shop US referral fees, affiliate commission, payout and profit per sale."}</script>
+</head>
+<body>
+<header class="topbar"><a class="logo" href="/"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="6" fill="#25f4ee"/><rect x="8" y="8" width="60" height="60" rx="6" fill="#e91e4c" transform="translate(-6 -6)"/><rect x="5" y="5" width="54" height="54" rx="5" fill="#101014"/><text x="32" y="44" font-family="Arial Black,Arial" font-size="34" font-weight="900" fill="#ffd21f" text-anchor="middle">%</text></svg><span>TikTok Shop Fee Calculator</span></a>
+<nav><a href="/">Calculator</a><a href="/tiktok-shop-fees-50-dollar-sale.html">$50 sale</a><a href="/tiktok-shop-referral-fee-by-category.html">Fees by category</a><a href="/tiktok-shop-affiliate-commission.html">Affiliate commission</a></nav></header>
+<div class="ticker">US referral fee: 6% most categories · 5% fine jewelry &amp; pre-owned · no separate payment processing fee · rates checked against TikTok Seller Center (updated Dec 1, 2026)</div>
+
+<main class="wrap">
+<div class="hero">
+<section>
+<h1>TikTok Shop fee calculator</h1>
+<div class="answer">On a <strong>$25 item + $5 shipping</strong>, TikTok Shop's US referral fee is <strong>$1.80</strong> — 6% of the $30 the buyer pays before tax. You keep $28.20 before affiliate commission and your own costs.</div>
+<p class="intro">Most US categories pay a <strong>6% referral fee</strong> (in place since April 1, 2024). Five fine-jewelry categories and everything pre-owned pay <strong>5%</strong>. There is <strong>no separate payment processing fee</strong> on top — the referral fee covers everything except shipping and tax. Enter your numbers and the calculator does the rest, including creator (affiliate) commission and your profit after product and postage costs.</p>
+</section>
+<section class="calc" aria-label="Fee calculator">
+<h2>Calculate your payout</h2>
+<p class="small" style="color:#ccc;margin:0">Updates as you type. Nothing is sent anywhere.</p>
+<div class="row">
+<div><label for="price">Item price ($)</label><input id="price" type="number" min="0" step="0.01" value="25"></div>
+<div><label for="shipping">Shipping buyer pays ($)</label><input id="shipping" type="number" min="0" step="0.01" value="5"></div>
+</div>
+<label for="rate">Category referral rate</label>
+<select id="rate"><option value="6" selected>6% — most categories</option><option value="5">5% — fine jewelry / pre-owned</option></select>
+<div class="row">
+<div><label for="affiliate">Affiliate commission (%)</label><input id="affiliate" type="number" min="0" step="0.5" value="0"></div>
+<div><label for="cost">Product cost ($)</label><input id="cost" type="number" min="0" step="0.01" value="10"></div>
+</div>
+<label for="postage">Your postage + packaging ($)</label><input id="postage" type="number" min="0" step="0.01" value="0">
+<div class="result">
+<table>
+<tr><td>Fee base (price + buyer shipping)</td><td id="r-base">$30.00</td></tr>
+<tr><td id="r-rate-label">Referral fee</td><td id="r-referral">-$1.80</td></tr>
+<tr><td id="r-aff-label">Affiliate commission</td><td id="r-affiliate">-$0.00</td></tr>
+<tr><td>Profit after your costs</td><td id="r-profit">$18.20</td></tr>
+<tr><td>Break-even item price</td><td id="r-breakeven">$5.64</td></tr>
+</table>
+<div class="payout"><span>You keep (payout)</span><b id="r-payout">$28.20</b></div>
+<p class="small" style="color:#bbb">Payout is before product cost and your postage. Profit subtracts both. Break-even is the item price that covers your costs at these settings.</p>
+</div>
+</section>
+</div>
+
+<h2>Referral fee in plain dollars</h2>
+<p class="muted">Item price only, buyer pays no shipping. If the buyer also pays shipping, add it first — the fee is charged on item price plus buyer-paid shipping.</p>
+<table><tr><th>Item price</th><th>Fee at 6%</th><th>You keep</th><th>Fee at 5%</th><th>You keep</th></tr>
+<tr><td>$10</td><td>$0.60</td><td>$9.40</td><td>$0.50</td><td>$9.50</td></tr>
+<tr><td>$25</td><td>$1.50</td><td>$23.50</td><td>$1.25</td><td>$23.75</td></tr>
+<tr><td>$50</td><td>$3.00</td><td>$47.00</td><td>$2.50</td><td>$47.50</td></tr>
+<tr><td>$100</td><td>$6.00</td><td>$94.00</td><td>$5.00</td><td>$95.00</td></tr></table>
+<p>Worked example with shipping: a $50 item where the buyer pays $5 shipping is charged on $55, so the 6% fee is <strong>$3.30</strong>, not $3.00. See the full breakdown on the <a href="/tiktok-shop-fees-50-dollar-sale.html">fees on a $50 sale</a> page.</p>
+
+<h2>What exactly is the fee charged on?</h2>
+<p>The referral fee base is the <strong>item price after any seller-funded discount, plus the shipping fee the buyer pays</strong>. Two details catch sellers out:</p>
+<ul>
+<li><strong>TikTok-funded coupons are added back.</strong> If TikTok gives the buyer a coupon, your fee is still calculated as if that discount had not reduced the price.</li>
+<li><strong>Sales tax is not in the base.</strong> Tax the buyer pays does not increase your fee.</li>
+</ul>
+<p>So "free shipping" does not dodge the fee — it just moves the shipping money into the item price, where it is charged at the same rate. What changes your fee is the total the buyer pays for item plus shipping, before tax.</p>
+
+<h2>The other deductions to plan for</h2>
+<div class="cards">
+<div class="card"><h3>Affiliate (creator) commission</h3><p>You set the rate yourself. It is calculated on the <strong>item price only, not shipping</strong>, and it comes out on top of the referral fee. A 10% commission on a $25 item is $2.50. <a href="/tiktok-shop-affiliate-commission.html">How affiliate commission stacks with fees →</a></p></div>
+<div class="card"><h3>Refunds</h3><p>When an order is refunded, the referral fee is returned minus a <strong>refund administration fee of 20% of the returned referral fee, capped at $5 per SKU</strong>. On a $3.00 referral fee, that admin fee is $0.60.</p></div>
+<div class="card"><h3>High-value promotion</h3><p>From <strong>October 30 to December 31, 2026</strong>, certain high-value categories pay <strong>2.9%</strong> on the portion above a threshold ($1,500 / $3,000 / $4,500 depending on category). This calculator uses the standard rate — check the official page for whether your category and threshold qualify.</p></div>
+</div>
+
+<h2>Which rate is my category?</h2>
+<p>Default assumption: <strong>6%</strong>. The 5% rate applies to five fine-jewelry categories — Diamond, Gold, Jade, Platinum Carat Gold, and Ruby / Sapphire / Emerald — and to <strong>all pre-owned items</strong>. Full list and how to check your own category: <a href="/tiktok-shop-referral-fee-by-category.html">TikTok Shop referral fee by category</a>.</p>
+
+<h2>Frequently asked questions</h2>
+<details open><summary>Does TikTok Shop charge a payment processing fee on top?</summary><p>No. There is no separate payment processing fee; the referral fee covers everything except shipping and tax.</p></details>
+<details><summary>Is the fee charged on shipping?</summary><p>Yes — on the shipping fee the buyer pays. A $25 item with $5 buyer-paid shipping is charged on $30, so $1.80 at 6%.</p></details>
+<details><summary>What happens to the fee on a refund?</summary><p>The referral fee is returned, minus a refund administration fee of 20% of the returned referral fee, capped at $5 per SKU.</p></details>
+<details><summary>Where do these rates come from?</summary><p>TikTok Seller Center's US referral fee page, updated December 1, 2026: <a href="https://seller-us.tiktok.com/university/essay?knowledge_id=5988482086864682">seller-us.tiktok.com — referral fee by category</a>. We re-check rates monthly; if the official page and this site ever disagree, the official page wins.</p></details>
+</main>
+<footer><div class="inner">
+<p><strong>TikTok Shop Fee Calculator</strong> — an independent estimator, not affiliated with TikTok. Fees change; confirm your category on the <a href="https://seller-us.tiktok.com/university/essay?knowledge_id=5988482086864682">official TikTok Shop US referral fee page</a> before you price.</p>
+<p>Contact: <a href="mailto:hugo@kaimomedia.com">hugo@kaimomedia.com</a> · <a href="/privacy.html">Privacy</a></p>
+<p class="small">More free seller &amp; maker tools from the same lab:</p>
+<div class="labs"><a href="https://etsy-fee-calculator-two.vercel.app/">Etsy fee calculator</a><a href="https://gravel-calculator-ebon.vercel.app/">Gravel calculator</a><a href="https://whatnot-fee-calculator-one.vercel.app/">Whatnot fee calculator</a><a href="https://stripe-fee-calculator.vercel.app/">Stripe fee calculator</a><a href="https://ebay-fee-calculator-ecru.vercel.app/">eBay fee calculator</a><a href="https://generator-size-calculator-one.vercel.app/">Generator size calculator</a><a href="https://hyrox-training-plan-lemon.vercel.app/">HYROX training plan</a><a href="https://soccer-coaching-license.vercel.app/">Soccer coaching license</a><a href="https://concrete-calculator-eta.vercel.app/">Concrete calculator</a><a href="https://llms-txt-generator-bice.vercel.app/">llms.txt generator</a><a href="https://youtube-monetization-checker-jet.vercel.app/">YouTube monetization checker</a><a href="https://eu-epr-cost-calculator.vercel.app/">EU EPR cost calculator</a></div>
+<p class="small">Rates on this site checked 2026-12-16 against TikTok Seller Center (page updated 2026-12-01).</p>
+</div></footer>
+<script src="/assets/app.js"></script>
+</body></html>

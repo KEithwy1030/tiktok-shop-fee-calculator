@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tiktok-shop-fee-calculator.vercel.app/sitemap.xml
