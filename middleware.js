@@ -29,5 +29,5 @@ export default function middleware(request, event) {
 }
 
 export const config = {
-  matcher: ['/', '/index.html', '/tiktok-shop-fees-50-dollar-sale.html', '/tiktok-shop-referral-fee-by-category.html', '/tiktok-shop-affiliate-commission.html', '/privacy.html', '/llms.txt', '/robots.txt', '/sitemap.xml'],
+  matcher: ['/', '/index.html', '/tiktok-shop-fees-50-dollar-sale', '/tiktok-shop-fees-50-dollar-sale.html', '/tiktok-shop-referral-fee-by-category', '/tiktok-shop-referral-fee-by-category.html', '/tiktok-shop-affiliate-commission', '/tiktok-shop-affiliate-commission.html', '/privacy', '/privacy.html', '/llms.txt', '/robots.txt', '/sitemap.xml'],
 };
