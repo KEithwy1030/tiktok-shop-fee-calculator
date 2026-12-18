@@ -11,3 +11,4 @@
 - 交互：费率点选 chip（6%/5%），结果可分享（URL 参数+复制/系统分享）
 - 文案 686 词；护标题/canonical/OG/GA4 G-QF09F08XRE/结构化（WebApplication+FAQPage）/费率 6%/5%
 - 部署：Cloudflare Pages，node scripts/deploy-pages.mjs --run（带 worker/routes）
+- 视觉锚点 v2（2026-12-19 资产重判）：撤卡顶横幅图。照片退为配角、进竖屏手机取景框（9:15.2 手机框+LIVE 牌+取景四角+右侧互动栏），与编号输入并排——卖家在直播里卖货，框里就是买家看到的画面，费从这一单出。桌面框宽166px，手机116px且框内文案隐藏，首屏输入+到手全可见。资产仍 assets/creator-live-desk.webp（1080x462，约54KB，object-position 31% 竖裁创作者+产品）。盲评86。
