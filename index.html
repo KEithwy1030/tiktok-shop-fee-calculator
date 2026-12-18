@@ -19,91 +19,243 @@
 <link rel="apple-touch-icon" href="/assets/favicon-180.png">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Space+Grotesk:wght@400;600;700&display=swap" rel="stylesheet">
-<link rel="stylesheet" href="/assets/style.css">
+<link href="https://fonts.googleapis.com/css2?family=Baloo+2:wght@600;700;800&family=Quicksand:wght@500;600;700&display=swap" rel="stylesheet">
 <script async src="https://www.googletagmanager.com/gtag/js?id=G-QF09F08XRE"></script>
 <script>window.dataLayer=window.dataLayer||[];function gtag(){dataLayer.push(arguments)}gtag('js',new Date());gtag('config','G-QF09F08XRE');</script>
 <script type="application/ld+json">{"@context":"https://schema.org","@type":"WebApplication","name":"TikTok Shop Fee Calculator","applicationCategory":"FinanceApplication","operatingSystem":"Web","offers":{"@type":"Offer","price":"0","priceCurrency":"USD"},"description":"Estimate TikTok Shop US referral fees, affiliate commission, payout and profit per sale."}</script>
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"FAQPage","mainEntity":[{"@type":"Question","name":"Does TikTok Shop charge a payment processing fee on top?","acceptedAnswer":{"@type":"Answer","text":"No. There is no separate payment processing fee; the referral fee covers everything except shipping and tax."}},{"@type":"Question","name":"Is the TikTok Shop fee charged on shipping?","acceptedAnswer":{"@type":"Answer","text":"Yes, on the shipping fee the buyer pays. A $25 item with $5 buyer-paid shipping is charged on $30, so $1.80 at 6%."}},{"@type":"Question","name":"What happens to the fee on a refund?","acceptedAnswer":{"@type":"Answer","text":"The referral fee is returned, minus a refund administration fee of 20% of the returned referral fee, capped at $5 per SKU."}}]}</script>
+<style>
+:root{--bg:#f1eef7;--card:#fff;--ink:#241d33;--muted:#6a6280;--cyan:#0097a3;--cyanbg:#d9f4f5;--rose:#e91e4c;--rosebg:#fde3ea;--line:#ddd5ec}
+*{box-sizing:border-box}body{margin:0;background:var(--bg);color:var(--ink);font-family:Quicksand,system-ui,sans-serif;font-weight:600;line-height:1.55}
+a{color:var(--cyan)}h1,h2,h3{font-family:"Baloo 2",Quicksand,sans-serif;line-height:1.12;margin:0}
+.top{max-width:580px;margin:0 auto;padding:16px 18px 0;display:flex;justify-content:space-between;align-items:center;gap:10px}
+.brand{display:flex;align-items:center;gap:9px;font-family:"Baloo 2";font-weight:800;font-size:17px;color:var(--ink);text-decoration:none}
+.frame-ico{width:30px;height:30px;position:relative;flex:none}
+.frame-ico i{position:absolute;width:11px;height:11px;border:3px solid var(--cyan)}
+.frame-ico i:nth-child(1){top:0;left:0;border-right:0;border-bottom:0;border-radius:5px 0 0 0}
+.frame-ico i:nth-child(2){top:0;right:0;border-left:0;border-bottom:0;border-radius:0 5px 0 0;border-color:var(--rose)}
+.frame-ico i:nth-child(3){bottom:0;left:0;border-right:0;border-top:0;border-radius:0 0 0 5px;border-color:var(--rose)}
+.frame-ico i:nth-child(4){bottom:0;right:0;border-left:0;border-top:0;border-radius:0 0 5px 0}
+.frame-ico b{position:absolute;inset:0;display:grid;place-items:center;font-size:15px}
+nav{display:flex;gap:12px;font-size:13px}nav a{color:var(--muted);text-decoration:none;font-weight:700}
+main{max-width:580px;margin:0 auto;padding:14px 18px 110px}
+h1{font-size:clamp(30px,8vw,40px);font-weight:800}
+h1 .c{color:var(--cyan)}h1 .r{color:var(--rose)}
+.answer{margin:10px 0 4px;font-size:16.5px}
+.answer b{background:var(--cyanbg);padding:0 6px;border-radius:7px}
+.sub{color:var(--muted);font-size:14px;margin:6px 0 16px}
+.stage{position:relative;background:var(--card);border-radius:26px;padding:20px 20px 16px;box-shadow:0 10px 34px rgba(60,40,110,.13)}
+.stage .corner{position:absolute;width:26px;height:26px;border:4px solid var(--cyan);pointer-events:none}
+.stage .corner:nth-child(1){top:-7px;left:-7px;border-right:0;border-bottom:0;border-radius:14px 0 0 0}
+.stage .corner:nth-child(2){top:-7px;right:-7px;border-left:0;border-bottom:0;border-radius:0 14px 0 0;border-color:var(--rose)}
+.stage .corner:nth-child(3){bottom:-7px;left:-7px;border-right:0;border-top:0;border-radius:0 0 0 14px;border-color:var(--rose)}
+.stage .corner:nth-child(4){bottom:-7px;right:-7px;border-left:0;border-top:0;border-radius:0 0 14px 0}
+.live{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:700;letter-spacing:.09em;color:var(--muted);text-transform:uppercase}
+.live i{width:9px;height:9px;border-radius:50%;background:var(--rose);animation:pulse 1.6s infinite}
+@keyframes pulse{50%{opacity:.25}}
+.keep-lbl{font-size:13px;color:var(--muted);margin-top:10px}
+.keep{font-family:"Baloo 2";font-size:50px;font-weight:800;color:var(--cyan);line-height:1.02;font-variant-numeric:tabular-nums}
+.keep small{font-size:17px;color:var(--muted);font-family:Quicksand;font-weight:700}
+.lines{margin:12px 0 4px;border-top:2px dashed var(--line);padding-top:10px;font-size:15px}
+.lines div{display:flex;justify-content:space-between;padding:3.5px 0;font-variant-numeric:tabular-nums}
+.lines .fee{color:var(--rose);font-weight:700}
+.lines .tot{border-top:2px dashed var(--line);margin-top:6px;padding-top:8px;font-weight:700}
+.gridwrap{margin:16px 0 4px}
+.gridwrap h3{font-size:16px}
+.gridwrap p{margin:2px 0 9px;color:var(--muted);font-size:13.5px}
+.waffle{display:grid;grid-template-columns:repeat(20,1fr);gap:3px}
+.waffle i{aspect-ratio:1;border-radius:3px;background:#e7e1f3}
+.waffle i.k{background:var(--cyan)}.waffle i.f{background:var(--rose)}.waffle i.a{background:#f59e0b}.waffle i.x{background:#8b7fb8}
+.legend{display:flex;flex-wrap:wrap;gap:12px;font-size:12.5px;color:var(--muted);margin-top:8px}
+.legend i{width:10px;height:10px;border-radius:3px;display:inline-block;margin-right:4px}
+.inputs{margin-top:18px}
+.row{display:grid;grid-template-columns:1fr 1fr;gap:12px}
+label{display:block;font-size:13px;font-weight:700;color:var(--muted);margin:12px 0 5px}
+input{width:100%;padding:12px 13px;border:2px solid var(--line);border-radius:14px;font:inherit;font-size:17px;font-weight:700;background:#fbf9ff;color:var(--ink)}
+input:focus{outline:3px solid var(--cyanbg);border-color:var(--cyan)}
+.chips{display:flex;gap:9px}
+.chip{flex:1;padding:11px 8px;border:2px solid var(--line);border-radius:14px;background:#fbf9ff;font:inherit;font-weight:700;font-size:14.5px;cursor:pointer;color:var(--ink)}
+.chip[aria-pressed="true"]{background:var(--rose);border-color:var(--rose);color:#fff}
+.ruler{margin:20px 0 2px}
+.ruler h3{font-size:16px}.ruler p{margin:2px 0 12px;color:var(--muted);font-size:13.5px}
+.track{position:relative;height:14px;margin-top:30px;margin-bottom:30px;border-radius:8px;background:linear-gradient(90deg,var(--rosebg) 0,var(--rosebg) var(--be,20%),var(--cyanbg) var(--be,20%))}
+.pin{position:absolute;top:-7px;width:4px;height:28px;border-radius:3px;background:var(--ink);transform:translateX(-50%)}
+.pin span{position:absolute;top:-21px;left:50%;transform:translateX(-50%);font-size:12px;font-weight:700;white-space:nowrap}
+.pin.be{background:var(--rose)}.pin.be span{top:auto;bottom:-23px;color:var(--rose)}
+.share{margin-top:34px;width:100%;padding:14px;border:0;border-radius:16px;background:var(--ink);color:#fff;font:inherit;font-weight:700;font-size:16px;cursor:pointer}
+.share:active{transform:scale(.99)}
+section{margin-top:38px}section h2{font-size:25px;margin-bottom:8px}section p{margin:8px 0}
+table{width:100%;border-collapse:collapse;background:#fff;border-radius:16px;overflow:hidden;font-variant-numeric:tabular-nums;font-size:15px}
+th,td{padding:10px 12px;text-align:right;border-bottom:1px solid var(--line)}
+th:first-child,td:first-child{text-align:left}thead th{background:var(--ink);color:#fff;font-family:"Baloo 2"}
+details{background:#fff;border-radius:16px;padding:14px 17px;margin:10px 0}
+summary{font-weight:700;cursor:pointer;font-family:"Baloo 2";font-size:16.5px}
+details p{color:#453c5e}
+.note{background:var(--rosebg);border-radius:16px;padding:14px 17px}
+footer{max-width:580px;margin:0 auto;padding:0 18px 120px;color:var(--muted);font-size:13.5px}
+footer .labs{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}
+footer .labs a{background:#fff;border:1.5px solid var(--line);border-radius:99px;padding:5px 11px;text-decoration:none;color:var(--ink);font-size:12.5px;font-weight:700}
+.sticky{display:none}
+@media(max-width:640px){
+ h1{font-size:29px}.answer{font-size:15.5px}.sub{display:none}main{padding-top:8px}
+ nav a:not(:first-child){display:none}
+ .sticky{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;background:var(--ink);color:#fff;border-radius:18px;padding:11px 16px;align-items:center;justify-content:space-between;box-shadow:0 12px 30px rgba(30,20,60,.35)}
+ .sticky small{display:block;color:#c9c0e2;font-size:11.5px;font-weight:700;letter-spacing:.05em}
+ .sticky b{font-family:"Baloo 2";font-size:25px;color:#4fe3e0;font-variant-numeric:tabular-nums}
+ .sticky button{background:var(--rose);color:#fff;border:0;border-radius:12px;padding:11px 15px;font:inherit;font-weight:700;cursor:pointer}
+}
+</style>
 </head>
 <body>
-<header class="topbar"><a class="logo" href="/"><svg width="34" height="34" viewBox="0 0 64 64" aria-hidden="true"><rect x="2" y="2" width="60" height="60" rx="6" fill="#25f4ee"/><rect x="8" y="8" width="60" height="60" rx="6" fill="#e91e4c" transform="translate(-6 -6)"/><rect x="5" y="5" width="54" height="54" rx="5" fill="#101014"/><text x="32" y="44" font-family="Arial Black,Arial" font-size="34" font-weight="900" fill="#ffd21f" text-anchor="middle">%</text></svg><span>TikTok Shop Fee Calculator</span></a>
-<nav><a href="/">Calculator</a><a href="/tiktok-shop-fees-50-dollar-sale">$50 sale</a><a href="/tiktok-shop-referral-fee-by-category">Fees by category</a><a href="/tiktok-shop-affiliate-commission">Affiliate commission</a></nav></header>
-<div class="ticker">US referral fee: 6% most categories · 5% fine jewelry &amp; pre-owned · no separate payment processing fee · rates checked against TikTok Seller Center (updated Dec 1, 2026)</div>
+<header class="top">
+<a class="brand" href="/"><span class="frame-ico" aria-hidden="true"><i></i><i></i><i></i><i></i><b>%</b></span>TikTok Shop Fees</a>
+<nav><a href="/">Calculator</a><a href="/tiktok-shop-fees-50-dollar-sale">$50 sale</a><a href="/tiktok-shop-referral-fee-by-category">By category</a><a href="/tiktok-shop-affiliate-commission">Affiliate</a></nav>
+</header>
+<main>
+<h1>TikTok Shop fee calculator: <span class="c">what you keep</span>, <span class="r">what TikTok takes</span></h1>
+<p class="answer">On a <strong>$25 item + $5 shipping</strong>, the US referral fee is <b>$1.80</b> — 6% of the $30 the buyer pays before tax. You keep $28.20 before creator commission and your own costs.</p>
+<p class="sub">Most US categories pay 6% (since April 1, 2024); fine jewelry and pre-owned pay 5%. No separate payment processing fee. Rates checked against <a href="https://seller-us.tiktok.com/university/essay?knowledge_id=5988482086864682">TikTok Seller Center</a>, updated Dec 1, 2026.</p>
 
-<main class="wrap">
-<div class="hero">
+<div class="stage" aria-label="Fee calculator">
+<span class="corner"></span><span class="corner"></span><span class="corner"></span><span class="corner"></span>
+<div class="live"><i></i> Your sale, in frame — start here</div>
+<div class="row" style="margin-top:6px">
+<div><label for="price">1 · Item price ($)</label><input id="price" type="number" min="0" step="0.01" value="25" inputmode="decimal"></div>
+<div><label for="shipping">2 · Shipping buyer pays ($)</label><input id="shipping" type="number" min="0" step="0.01" value="5" inputmode="decimal"></div>
+</div>
+<label>3 · Your category rate — tap one</label>
+<div class="chips" role="group" aria-label="Referral rate">
+<button type="button" class="chip" data-rate="6" aria-pressed="true">6% · most categories</button>
+<button type="button" class="chip" data-rate="5" aria-pressed="false">5% · jewelry / pre-owned</button>
+</div>
+
+<div class="keep-lbl">You keep (payout, before your costs)</div>
+<div class="keep" id="r-payout">$28.20</div>
+<div class="lines">
+<div><span>Buyer pays (item + shipping)</span><span id="r-base">$30.00</span></div>
+<div><span id="r-rate-label">Referral fee 6%</span><span class="fee" id="r-referral">−$1.80</span></div>
+<div><span id="r-aff-label">Creator commission 0%</span><span class="fee" id="r-affiliate">−$0.00</span></div>
+<div class="tot"><span>Profit after your costs</span><span id="r-profit">$18.20</span></div>
+</div>
+
+<div class="gridwrap">
+<h3>Every $100 the buyer pays, split 100 ways</h3>
+<p id="waffle-cap">Each square is $1 of the buyer's payment at your current numbers.</p>
+<div class="waffle" id="waffle" aria-hidden="true"></div>
+<div class="legend"><span><i style="background:var(--cyan)"></i>You keep</span><span><i style="background:var(--rose)"></i>Referral fee</span><span><i style="background:#f59e0b"></i>Creator</span><span><i style="background:#8b7fb8"></i>Your costs</span></div>
+</div>
+
+<div class="inputs">
+<div class="row">
+<div><label for="affiliate">Creator commission (%)</label><input id="affiliate" type="number" min="0" step="0.5" value="0" inputmode="decimal"></div>
+<div><label for="cost">Product cost ($)</label><input id="cost" type="number" min="0" step="0.01" value="10" inputmode="decimal"></div>
+</div>
+<label for="postage">Your postage + packaging ($)</label>
+<input id="postage" type="number" min="0" step="0.01" value="0" inputmode="decimal">
+</div>
+
+<div class="ruler">
+<h3>Break-even ruler</h3>
+<p id="be-cap">Price above the pink mark and the sale covers your costs.</p>
+<div class="track" id="track"><div class="pin" id="pin-price"><span id="pin-price-lbl">$25.00</span></div><div class="pin be" id="pin-be"><span id="pin-be-lbl">break-even $5.64</span></div></div>
+</div>
+<button class="share" id="share" type="button">Copy a link to this exact result</button>
+</div>
+
 <section>
-<h1>TikTok Shop fee calculator</h1>
-<div class="answer">On a <strong>$25 item + $5 shipping</strong>, TikTok Shop's US referral fee is <strong>$1.80</strong> — 6% of the $30 the buyer pays before tax. You keep $28.20 before affiliate commission and your own costs.</div>
-<p class="intro">Most US categories pay a <strong>6% referral fee</strong> (in place since April 1, 2024). Five fine-jewelry categories and everything pre-owned pay <strong>5%</strong>. There is <strong>no separate payment processing fee</strong> on top — the referral fee covers everything except shipping and tax. Enter your numbers and the calculator does the rest, including creator (affiliate) commission and your profit after product and postage costs.</p>
-</section>
-<section class="calc" aria-label="Fee calculator">
-<h2>Calculate your payout</h2>
-<p class="small" style="color:#ccc;margin:0">Updates as you type. Nothing is sent anywhere.</p>
-<div class="row">
-<div><label for="price">Item price ($)</label><input id="price" type="number" min="0" step="0.01" value="25"></div>
-<div><label for="shipping">Shipping buyer pays ($)</label><input id="shipping" type="number" min="0" step="0.01" value="5"></div>
-</div>
-<label for="rate">Category referral rate</label>
-<select id="rate"><option value="6" selected>6% — most categories</option><option value="5">5% — fine jewelry / pre-owned</option></select>
-<div class="row">
-<div><label for="affiliate">Affiliate commission (%)</label><input id="affiliate" type="number" min="0" step="0.5" value="0"></div>
-<div><label for="cost">Product cost ($)</label><input id="cost" type="number" min="0" step="0.01" value="10"></div>
-</div>
-<label for="postage">Your postage + packaging ($)</label><input id="postage" type="number" min="0" step="0.01" value="0">
-<div class="result">
-<table>
-<tr><td>Fee base (price + buyer shipping)</td><td id="r-base">$30.00</td></tr>
-<tr><td id="r-rate-label">Referral fee</td><td id="r-referral">-$1.80</td></tr>
-<tr><td id="r-aff-label">Affiliate commission</td><td id="r-affiliate">-$0.00</td></tr>
-<tr><td>Profit after your costs</td><td id="r-profit">$18.20</td></tr>
-<tr><td>Break-even item price</td><td id="r-breakeven">$5.64</td></tr>
-</table>
-<div class="payout"><span>You keep (payout)</span><b id="r-payout">$28.20</b></div>
-<p class="small" style="color:#bbb">Payout is before product cost and your postage. Profit subtracts both. Break-even is the item price that covers your costs at these settings.</p>
-</div>
-</section>
-</div>
-
-<h2>Referral fee in plain dollars</h2>
-<p class="muted">Item price only, buyer pays no shipping. If the buyer also pays shipping, add it first — the fee is charged on item price plus buyer-paid shipping.</p>
-<table><tr><th>Item price</th><th>Fee at 6%</th><th>You keep</th><th>Fee at 5%</th><th>You keep</th></tr>
+<h2>The fee in plain dollars</h2>
+<p>Item price only, buyer pays no shipping. If the buyer also pays shipping, add it first — the fee is charged on item price plus buyer-paid shipping, before tax. So a $50 item with $5 shipping is charged on $55: the 6% fee is <strong>$3.30</strong>, not $3.00. Full breakdown: <a href="/tiktok-shop-fees-50-dollar-sale">fees on a $50 sale</a>.</p>
+<table><thead><tr><th>Item price</th><th>Fee at 6%</th><th>You keep</th><th>Fee at 5%</th><th>You keep</th></tr></thead>
+<tbody>
 <tr><td>$10</td><td>$0.60</td><td>$9.40</td><td>$0.50</td><td>$9.50</td></tr>
 <tr><td>$25</td><td>$1.50</td><td>$23.50</td><td>$1.25</td><td>$23.75</td></tr>
 <tr><td>$50</td><td>$3.00</td><td>$47.00</td><td>$2.50</td><td>$47.50</td></tr>
-<tr><td>$100</td><td>$6.00</td><td>$94.00</td><td>$5.00</td><td>$95.00</td></tr></table>
-<p>Worked example with shipping: a $50 item where the buyer pays $5 shipping is charged on $55, so the 6% fee is <strong>$3.30</strong>, not $3.00. See the full breakdown on the <a href="/tiktok-shop-fees-50-dollar-sale">fees on a $50 sale</a> page.</p>
+<tr><td>$100</td><td>$6.00</td><td>$94.00</td><td>$5.00</td><td>$95.00</td></tr>
+</tbody></table>
+</section>
 
-<h2>What exactly is the fee charged on?</h2>
-<p>The referral fee base is the <strong>item price after any seller-funded discount, plus the shipping fee the buyer pays</strong>. Two details catch sellers out:</p>
-<ul>
-<li><strong>TikTok-funded coupons are added back.</strong> If TikTok gives the buyer a coupon, your fee is still calculated as if that discount had not reduced the price.</li>
-<li><strong>Sales tax is not in the base.</strong> Tax the buyer pays does not increase your fee.</li>
-</ul>
-<p>So "free shipping" does not dodge the fee — it just moves the shipping money into the item price, where it is charged at the same rate. What changes your fee is the total the buyer pays for item plus shipping, before tax.</p>
+<section>
+<h2>What catches sellers out</h2>
+<p><strong>TikTok-funded coupons are added back.</strong> If TikTok gives your buyer a coupon, your fee is still calculated as if that discount had not reduced the price. Sales tax, though, is never in the fee base.</p>
+<p><strong>“Free shipping” does not dodge the fee.</strong> It just moves the shipping money into the item price, where it is charged at the same rate. What matters is the total the buyer pays for item plus shipping.</p>
+<p><strong>Creator commission stacks on top.</strong> You set the rate; it is charged on the item price only, not shipping. A 10% commission on a $25 item is another $2.50 gone. <a href="/tiktok-shop-affiliate-commission">How affiliate commission stacks →</a></p>
+<div class="note"><strong>Refunds:</strong> the referral fee comes back minus a refund administration fee of 20% of the returned fee, capped at $5 per SKU. On a $3.00 fee, that is $0.60 kept by TikTok.</div>
+<p>The 5% rate covers five fine-jewelry categories — Diamond, Gold, Jade, Platinum Carat Gold, and Ruby / Sapphire / Emerald — plus <strong>all pre-owned items</strong>. Everyone else: assume 6%. <a href="/tiktok-shop-referral-fee-by-category">Check your category →</a> One exception: from Oct 30 to Dec 31, 2026, some high-value categories pay 2.9% above a $1,500–$4,500 threshold; this calculator uses the standard rate.</p>
+</section>
 
-<h2>The other deductions to plan for</h2>
-<div class="cards">
-<div class="card"><h3>Affiliate (creator) commission</h3><p>You set the rate yourself. It is calculated on the <strong>item price only, not shipping</strong>, and it comes out on top of the referral fee. A 10% commission on a $25 item is $2.50. <a href="/tiktok-shop-affiliate-commission">How affiliate commission stacks with fees →</a></p></div>
-<div class="card"><h3>Refunds</h3><p>When an order is refunded, the referral fee is returned minus a <strong>refund administration fee of 20% of the returned referral fee, capped at $5 per SKU</strong>. On a $3.00 referral fee, that admin fee is $0.60.</p></div>
-<div class="card"><h3>High-value promotion</h3><p>From <strong>October 30 to December 31, 2026</strong>, certain high-value categories pay <strong>2.9%</strong> on the portion above a threshold ($1,500 / $3,000 / $4,500 depending on category). This calculator uses the standard rate — check the official page for whether your category and threshold qualify.</p></div>
-</div>
-
-<h2>Which rate is my category?</h2>
-<p>Default assumption: <strong>6%</strong>. The 5% rate applies to five fine-jewelry categories — Diamond, Gold, Jade, Platinum Carat Gold, and Ruby / Sapphire / Emerald — and to <strong>all pre-owned items</strong>. Full list and how to check your own category: <a href="/tiktok-shop-referral-fee-by-category">TikTok Shop referral fee by category</a>.</p>
-
-<h2>Frequently asked questions</h2>
+<section>
+<h2>Questions, answered straight</h2>
 <details open><summary>Does TikTok Shop charge a payment processing fee on top?</summary><p>No. There is no separate payment processing fee; the referral fee covers everything except shipping and tax.</p></details>
 <details><summary>Is the fee charged on shipping?</summary><p>Yes — on the shipping fee the buyer pays. A $25 item with $5 buyer-paid shipping is charged on $30, so $1.80 at 6%.</p></details>
 <details><summary>What happens to the fee on a refund?</summary><p>The referral fee is returned, minus a refund administration fee of 20% of the returned referral fee, capped at $5 per SKU.</p></details>
-<details><summary>Where do these rates come from?</summary><p>TikTok Seller Center's US referral fee page, updated December 1, 2026: <a href="https://seller-us.tiktok.com/university/essay?knowledge_id=5988482086864682">seller-us.tiktok.com — referral fee by category</a>. We re-check rates monthly; if the official page and this site ever disagree, the official page wins.</p></details>
+<details><summary>Where do these rates come from?</summary><p>TikTok Seller Center's US referral fee page, updated December 1, 2026: <a href="https://seller-us.tiktok.com/university/essay?knowledge_id=5988482086864682">seller-us.tiktok.com — referral fee by category</a>. If that page and this site ever disagree, the official page wins.</p></details>
+</section>
 </main>
-<footer><div class="inner">
-<p><strong>TikTok Shop Fee Calculator</strong> — an independent estimator, not affiliated with TikTok. Fees change; confirm your category on the <a href="https://seller-us.tiktok.com/university/essay?knowledge_id=5988482086864682">official TikTok Shop US referral fee page</a> before you price.</p>
+<footer>
+<p><strong>TikTok Shop Fee Calculator</strong> — an independent estimator, not affiliated with TikTok. Confirm your category on the <a href="https://seller-us.tiktok.com/university/essay?knowledge_id=5988482086864682">official referral fee page</a> before you price. Rates checked 2026-12-16.</p>
 <p>Contact: <a href="mailto:hugo@kaimomedia.com">hugo@kaimomedia.com</a> · <a href="/privacy">Privacy</a></p>
-<p class="small">More free seller &amp; maker tools from the same lab:</p>
-<div class="labs"><a href="https://etsy-fee-calculator-six.vercel.app/">Etsy fee calculator</a><a href="https://gravel-calculator-six.vercel.app/">Gravel calculator</a><a href="https://whatnot-fee-calculator-fawn.vercel.app/">Whatnot fee calculator</a><a href="https://stripe-fee-calculator-six.vercel.app/">Stripe fee calculator</a><a href="https://ebay-fee-calculator-xi.vercel.app/">eBay fee calculator</a><a href="https://generator-size-calculator-sigma.vercel.app/">Generator size calculator</a><a href="https://hyrox-training-plan-sepia.vercel.app/">HYROX training plan</a><a href="https://soccer-coaching-license-two.vercel.app/">Soccer coaching license</a><a href="https://concrete-calculator-henna.vercel.app/">Concrete calculator</a><a href="https://llms-txt-generator-three-gamma.vercel.app/">llms.txt generator</a><a href="https://youtube-monetization-checker-rust.vercel.app/">YouTube monetization checker</a><a href="https://eu-epr-cost-calculator-azure.vercel.app/">EU EPR cost calculator</a></div>
-<p class="small">Rates on this site checked 2026-12-16 against TikTok Seller Center (page updated 2026-12-01).</p>
-</div></footer>
-<script src="/assets/app.js"></script>
+<p>More free seller tools from the same lab:</p>
+<div class="labs"><a href="https://etsy-fee-calculator-six.vercel.app/">Etsy fees</a><a href="https://ebay-fee-calculator-xi.vercel.app/">eBay fees</a><a href="https://whatnot-fee-calculator-fawn.vercel.app/">Whatnot fees</a><a href="https://stripe-fee-calculator-six.vercel.app/">Stripe fees</a><a href="https://gravel-calculator-six.vercel.app/">Gravel calculator</a><a href="https://eu-epr-cost-calculator-azure.vercel.app/">EU EPR costs</a></div>
+</footer>
+<div class="sticky"><div><small>YOU KEEP</small><b id="sticky-keep">$28.20</b></div><button type="button" id="share2">Share result</button></div>
+<script>
+(function(){
+var rate=6, ids=["price","shipping","affiliate","cost","postage"];
+function num(id){var v=parseFloat(document.getElementById(id).value);return isNaN(v)||v<0?0:v;}
+function money(x){return (x<0?"−$":"$")+Math.abs(x).toFixed(2);}
+var waffle=document.getElementById("waffle"),cells=[];
+for(var i=0;i<100;i++){var c=document.createElement("i");waffle.appendChild(c);cells.push(c);}
+function calc(fire){
+ var price=num("price"),ship=num("shipping"),aff=num("affiliate")/100,r=rate/100;
+ var costs=num("cost")+num("postage"),base=price+ship;
+ var referral=base*r,commission=price*aff,payout=base-referral-commission,profit=payout-costs;
+ var denom=1-r-aff,be=denom>0?Math.max(0,(costs-ship*(1-r))/denom):null;
+ document.getElementById("r-base").textContent=money(base);
+ document.getElementById("r-referral").textContent="−"+money(referral);
+ document.getElementById("r-affiliate").textContent="−"+money(commission);
+ document.getElementById("r-payout").textContent=money(payout);
+ document.getElementById("sticky-keep").textContent=money(payout);
+ document.getElementById("r-profit").textContent=money(profit)+(price>0?" · "+(profit/price*100).toFixed(0)+"% margin":"");
+ document.getElementById("r-rate-label").textContent="Referral fee "+rate+"% of "+money(base);
+ document.getElementById("r-aff-label").textContent="Creator commission "+num("affiliate")+"%";
+ // waffle: shares of buyer payment (base); costs capped at payout share
+ var kf=base>0?Math.max(0,(payout-costs))/base:0, ff=base>0?referral/base:0, af=base>0?commission/base:0, xf=Math.max(0,1-kf-ff-af);
+ var nk=Math.round(kf*100),nf=Math.round(ff*100),na=Math.round(af*100),nx=Math.max(0,100-nk-nf-na);
+ cells.forEach(function(c,i){c.className=i<nk?"k":i<nk+nf?"f":i<nk+nf+na?"a":i<nk+nf+na+nx?"x":"";});
+ document.getElementById("waffle-cap").textContent="Of every $100 the buyer pays: you keep about $"+nk+" after fees and costs, TikTok takes $"+nf+(na?", creators take $"+na:"")+", your costs eat $"+nx+".";
+ // ruler
+ var max=Math.max(price,be||0,10)*1.25;
+ var bePct=be===null?100:Math.min(96,be/max*100), prPct=Math.min(97,price/max*100);
+ document.getElementById("track").style.setProperty("--be",bePct+"%");
+ document.getElementById("pin-price").style.left=prPct+"%";
+ document.getElementById("pin-be").style.left=bePct+"%";
+ document.getElementById("pin-price-lbl").textContent="your price "+money(price);
+ document.getElementById("pin-be-lbl").textContent=be===null?"no break-even":"break-even "+money(be);
+ document.getElementById("be-cap").textContent=be===null?"At this commission, no price covers your costs — lower the creator rate or your costs.":(price>=be?"Your price sits in the cyan zone: this sale covers your costs by "+money(profit)+".":"Your price sits in the pink zone: raise it to "+money(be)+" just to cover costs.");
+ if(fire&&window.gtag)gtag("event","calculate",{price:price,shipping:ship,rate_percent:rate,affiliate_percent:num("affiliate"),referral_fee:Math.round(referral*100)/100,payout:Math.round(payout*100)/100});
+}
+document.querySelectorAll(".chip").forEach(function(ch){ch.addEventListener("click",function(){
+ rate=parseFloat(ch.dataset.rate);
+ document.querySelectorAll(".chip").forEach(function(o){o.setAttribute("aria-pressed",o===ch?"true":"false");});
+ calc(true);
+});});
+ids.forEach(function(id){document.getElementById(id).addEventListener("input",function(){calc(true);});});
+// shareable result via URL params
+var q=new URLSearchParams(location.search);
+ids.forEach(function(id){if(q.get(id)!==null)document.getElementById(id).value=q.get(id);});
+if(q.get("rate")==="5")document.querySelector('[data-rate="5"]').click();
+function share(btn){
+ var p=new URLSearchParams();ids.forEach(function(id){p.set(id,document.getElementById(id).value);});p.set("rate",rate);
+ var url=location.origin+location.pathname+"?"+p.toString();
+ history.replaceState(null,"",url);
+ function done(){var t=btn.textContent;btn.textContent="Link copied ✓";setTimeout(function(){btn.textContent=t;},1800);if(window.gtag)gtag("event","share_result");}
+ if(navigator.share){navigator.share({title:document.title,url:url}).then(done).catch(function(){});}
+ else if(navigator.clipboard){navigator.clipboard.writeText(url).then(done);}
+}
+document.getElementById("share").addEventListener("click",function(){share(this);});
+document.getElementById("share2").addEventListener("click",function(){share(this);});
+document.querySelectorAll('a[href^="http"]').forEach(function(a){if(a.hostname&&a.hostname!==location.hostname)a.addEventListener("click",function(){if(window.gtag)gtag("event","outbound_click",{link_url:a.href});});});
+calc(false);
+})();
+</script>
 </body></html>
