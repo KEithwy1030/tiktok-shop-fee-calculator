@@ -1,12 +1,13 @@
-# DESIGN.md — TikTok Shop Fee Calculator
+# DESIGN.md — TikTok Shop Fee Calculator（2026-12-18 改版）
 
-气质：「直播间价签」。黑底价签牌、荧光青与玫红错位描边、黄色 SOLD 价签、跑马灯费率条。
-与现有 12 站不同：不是账本（EPR）、不是收据/拍卖、不是赛道荧光、不是教练绿；本批唯一黑价签牌面。
+气质：「创作者取景框」。浅灰紫底、青=到手/玫红=费用双色分工、取景框四角括住计算卡、直播红点。
+防撞：与 ebay 冷灰白钴蓝账行、whatnot 黑紫竞拍舞台、EPR 深港蓝绿金地图全不同（底色/字体/骨架/卡片/按钮五项全异）。
 
 ## Token
-- --ink:#101014 --paper:#faf7ef --cyan:#00a8ad（深青保对比度） --rose:#e91e4c --tag:#ffd21f --muted:#5b5b66 --line:#101014
-- 字体：标题 "Archivo Black"，正文 "Space Grotesk"/system，数字 tabular
-- 圆角 4px（价签硬角），2px 黑边 + 青/玫红错位硬阴影（无渐变）
-- 布局：顶部黑导航 + 黄色费率跑马条；首屏左右分栏，左一句话答案+明文金额表，右黑计算器卡（手机上下堆叠、计算器紧跟标题区）
-- 记忆点：黄色斜贴价签显示到手金额；logo=黑方块内青/玫红错位的 % 符号，纯符号无文字，16px 可辨
-- 禁：紫色渐变、卡片套卡片、默认系统蓝、编造搜索量/费率
+- --bg:#f1eef7 --ink:#241d33 --cyan:#0097a3（到手） --rose:#e91e4c（费用） --muted:#6a6280
+- 字体：Baloo 2 标题 / Quicksand 正文，数字 tabular
+- 骨架：窄列 580px 竖屏卡片流；结果在卡顶，输入在下；手机吸底结果条+分享
+- 视觉图（随输入动）：百格图（每 $100 买家付款拆到手/费率/创作者/成本）+ 保本刻度尺（价格针 vs break-even 针，粉/青区）
+- 交互：费率点选 chip（6%/5%），结果可分享（URL 参数+复制/系统分享）
+- 文案 686 词；护标题/canonical/OG/GA4 G-QF09F08XRE/结构化（WebApplication+FAQPage）/费率 6%/5%
+- 部署：Cloudflare Pages，node scripts/deploy-pages.mjs --run（带 worker/routes）
