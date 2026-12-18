@@ -43,15 +43,35 @@ h1{font-size:clamp(30px,8vw,40px);font-weight:800}
 h1 .c{color:var(--cyan)}h1 .r{color:var(--rose)}
 .answer{margin:10px 0 4px;font-size:16.5px}
 .answer b{background:var(--cyanbg);padding:0 6px;border-radius:7px}
-.sub{color:var(--muted);font-size:14px;margin:6px 0 16px}
+.sub{color:var(--muted);font-size:14px;margin:6px 0 12px}
 .stage{position:relative;background:var(--card);border-radius:26px;padding:20px 20px 16px;box-shadow:0 10px 34px rgba(60,40,110,.13)}
 .stage .corner{position:absolute;width:26px;height:26px;border:4px solid var(--cyan);pointer-events:none}
 .stage .corner:nth-child(1){top:-7px;left:-7px;border-right:0;border-bottom:0;border-radius:14px 0 0 0}
 .stage .corner:nth-child(2){top:-7px;right:-7px;border-left:0;border-bottom:0;border-radius:0 14px 0 0;border-color:var(--rose)}
 .stage .corner:nth-child(3){bottom:-7px;left:-7px;border-right:0;border-top:0;border-radius:0 0 0 14px;border-color:var(--rose)}
 .stage .corner:nth-child(4){bottom:-7px;right:-7px;border-left:0;border-top:0;border-radius:0 0 14px 0}
-.live{display:flex;align-items:center;gap:7px;font-size:12px;font-weight:700;letter-spacing:.09em;color:var(--muted);text-transform:uppercase}
-.live i{width:9px;height:9px;border-radius:50%;background:var(--rose);animation:pulse 1.6s infinite}
+.stage-top{display:grid;grid-template-columns:1fr 166px;gap:22px;align-items:start}
+.stage-top .row{grid-template-columns:1fr 1fr}
+.stage-top .chips{flex-direction:column}
+.stage-top label{font-size:12.5px}
+.phone{margin:2px 0 0;transform:rotate(-1.2deg)}
+.phone-body{position:relative;background:#17121f;border-radius:32px;padding:9px;box-shadow:0 16px 36px rgba(36,29,51,.35),inset 0 0 0 2px #3a3049}
+.phone-body::before{content:"";position:absolute;top:9px;left:50%;transform:translateX(-50%);width:44px;height:13px;background:#17121f;border-radius:0 0 9px 9px;z-index:3}
+.phone-screen{position:relative;border-radius:24px;overflow:hidden;aspect-ratio:9/15.2;background:#241d33}
+.phone-screen img{display:block;width:100%;height:100%;object-fit:cover;object-position:31% 50%}
+.phone-screen::after{content:"";position:absolute;inset:auto 0 0;height:38%;background:linear-gradient(180deg,transparent,rgba(23,18,31,.72))}
+.live{position:absolute;top:12px;left:10px;z-index:2;display:flex;align-items:center;gap:6px;font-size:10.5px;font-weight:700;letter-spacing:.1em;color:#fff;text-transform:uppercase;background:var(--rose);padding:4px 9px;border-radius:7px}
+.live i{width:7px;height:7px;border-radius:50%;background:#fff;animation:pulse 1.6s infinite}
+.vf i{position:absolute;width:17px;height:17px;border:3px solid rgba(255,255,255,.92);z-index:2;pointer-events:none}
+.vf i:nth-child(1){top:34px;left:9px;border-right:0;border-bottom:0;border-radius:6px 0 0 0}
+.vf i:nth-child(2){top:34px;right:9px;border-left:0;border-bottom:0;border-radius:0 6px 0 0}
+.vf i:nth-child(3){bottom:9px;left:9px;border-right:0;border-top:0;border-radius:0 0 0 6px}
+.vf i:nth-child(4){bottom:9px;right:9px;border-left:0;border-top:0;border-radius:0 0 6px 0}
+.rail{position:absolute;right:8px;bottom:44px;z-index:2;display:flex;flex-direction:column;gap:11px}
+.rail span{width:29px;height:29px;border-radius:50%;background:rgba(23,18,31,.5);display:grid;place-items:center}
+.rail svg{width:15px;height:15px;fill:#fff}
+.phone-cap{position:absolute;left:11px;right:44px;bottom:11px;z-index:2;color:#fff;font-size:11.5px;font-weight:700;line-height:1.35}
+.phone figcaption{margin-top:9px;text-align:center;color:var(--muted);font-size:12px;font-weight:700}
 @keyframes pulse{50%{opacity:.25}}
 .keep-lbl{font-size:13px;color:var(--muted);margin-top:10px}
 .keep{font-family:"Baloo 2";font-size:50px;font-weight:800;color:var(--cyan);line-height:1.02;font-variant-numeric:tabular-nums}
@@ -97,7 +117,14 @@ footer .labs{display:flex;flex-wrap:wrap;gap:7px;margin:10px 0}
 footer .labs a{background:#fff;border:1.5px solid var(--line);border-radius:99px;padding:5px 11px;text-decoration:none;color:var(--ink);font-size:12.5px;font-weight:700}
 .sticky{display:none}
 @media(max-width:640px){
- h1{font-size:29px}.answer{font-size:15.5px}.sub{display:none}main{padding-top:8px}
+ h1{font-size:27px}.answer{font-size:15px;margin:8px 0 2px}.sub{display:none}main{padding-top:6px}
+ .top{padding-top:10px}.stage{padding:14px 16px 14px}
+ .stage-top{grid-template-columns:1fr 116px;gap:14px}
+ .stage-top .row{grid-template-columns:1fr}
+ .phone-body{border-radius:26px;padding:7px}.phone-screen{border-radius:20px;aspect-ratio:9/14.6}
+ .phone figcaption{font-size:11px}.phone-cap{display:none}.rail span{width:25px;height:25px}.rail{bottom:40px;gap:9px}
+ label{margin:9px 0 4px}input{padding:10px 12px}.chip{padding:9px 6px;font-size:14px}
+ .keep{font-size:44px}.keep-lbl{margin-top:8px}.lines{margin-top:8px;padding-top:7px}
  nav a:not(:first-child){display:none}
  .sticky{display:flex;position:fixed;left:12px;right:12px;bottom:12px;z-index:9;background:var(--ink);color:#fff;border-radius:18px;padding:11px 16px;align-items:center;justify-content:space-between;box-shadow:0 12px 30px rgba(30,20,60,.35)}
  .sticky small{display:block;color:#c9c0e2;font-size:11.5px;font-weight:700;letter-spacing:.05em}
@@ -118,15 +145,25 @@ footer .labs a{background:#fff;border:1.5px solid var(--line);border-radius:99px
 
 <div class="stage" aria-label="Fee calculator">
 <span class="corner"></span><span class="corner"></span><span class="corner"></span><span class="corner"></span>
-<div class="live"><i></i> Your sale, in frame — start here</div>
-<div class="row" style="margin-top:6px">
-<div><label for="price">1 · Item price ($)</label><input id="price" type="number" min="0" step="0.01" value="25" inputmode="decimal"></div>
-<div><label for="shipping">2 · Shipping buyer pays ($)</label><input id="shipping" type="number" min="0" step="0.01" value="5" inputmode="decimal"></div>
+<div class="stage-top">
+<div>
+<div class="row">
+<div><label for="price" style="margin-top:2px">1 · Item price ($)</label><input id="price" type="number" min="0" step="0.01" value="25" inputmode="decimal"></div>
+<div><label for="shipping" style="margin-top:2px">2 · Shipping buyer pays ($)</label><input id="shipping" type="number" min="0" step="0.01" value="5" inputmode="decimal"></div>
 </div>
 <label>3 · Your category rate — tap one</label>
 <div class="chips" role="group" aria-label="Referral rate">
 <button type="button" class="chip" data-rate="6" aria-pressed="true">6% · most categories</button>
 <button type="button" class="chip" data-rate="5" aria-pressed="false">5% · jewelry / pre-owned</button>
+</div>
+</div>
+<figure class="phone"><div class="phone-body"><div class="phone-screen">
+<img src="/assets/creator-live-desk.webp" alt="A creator holding a skincare bottle up to her phone camera during a TikTok Shop livestream, parcels ready to ship on the desk" width="1080" height="462" fetchpriority="high" decoding="async">
+<span class="live"><i></i>Live</span>
+<span class="vf" aria-hidden="true"><i></i><i></i><i></i><i></i></span>
+<span class="rail" aria-hidden="true"><span><svg viewBox="0 0 24 24"><path d="M12 21.35l-1.45-1.32C5.4 15.36 2 12.28 2 8.5 2 5.42 4.42 3 7.5 3c1.74 0 3.41.81 4.5 2.09C13.09 3.81 14.76 3 16.5 3 19.58 3 22 5.42 22 8.5c0 3.78-3.4 6.86-8.55 11.54L12 21.35z"/></svg></span><span><svg viewBox="0 0 24 24"><path d="M4 3h16a2 2 0 0 1 2 2v11a2 2 0 0 1-2 2H9l-5 4V5a2 2 0 0 1 2-2z"/></svg></span><span><svg viewBox="0 0 24 24"><path d="M10 9V5l-7 7 7 7v-4.1c5 0 8.5 1.6 11 5.1-1-5-4-10-11-11z"/></svg></span></span>
+<span class="phone-cap">Your product, in frame.<br>The fee comes out of this sale.</span>
+</div></div><figcaption>What buyers see while you sell</figcaption></figure>
 </div>
 
 <div class="keep-lbl">You keep (payout, before your costs)</div>
