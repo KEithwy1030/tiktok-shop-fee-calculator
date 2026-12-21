@@ -19,7 +19,7 @@ const HELPER = '/home/hatch/workspace/custom-connectors/custom.cloudflare-pages-
 const root = join(dirname(fileURLToPath(import.meta.url)), '..');
 const { blake3 } = await import('/home/hatch/workspace/xiaodou-codes/cloudflare/node_modules/@noble/hashes/blake3.js');
 
-const CONTENT_TYPES = {'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.txt':'text/plain; charset=utf-8','.xml':'application/xml; charset=utf-8','.png':'image/png','.ico':'image/x-icon','.json':'application/json'};
+const CONTENT_TYPES = {'.html':'text/html; charset=utf-8','.css':'text/css; charset=utf-8','.js':'text/javascript; charset=utf-8','.txt':'text/plain; charset=utf-8','.xml':'application/xml; charset=utf-8','.png':'image/png','.webp':'image/webp','.ico':'image/x-icon','.json':'application/json'};
 // Only web assets ship; repo docs/config/source stay out of the deployment.
 const EXCLUDE = new Set(['DESIGN.md','README.md','vercel.json','middleware.js']);
 const EXCLUDE_DIRS = new Set(['functions','scripts']);
